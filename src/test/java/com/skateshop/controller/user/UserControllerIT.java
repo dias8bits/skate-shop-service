@@ -1,10 +1,8 @@
 package com.skateshop.controller.user;
 
 import com.skateshop.commons.FileUtils;
-import com.skateshop.commons.UserUtils;
 import com.skateshop.config.IntegrationTestConfig;
 import com.skateshop.config.RestAssuredConfig;
-import com.skateshop.repository.user.UserRepository;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.specification.RequestSpecification;
@@ -26,13 +24,7 @@ class UserControllerIT extends IntegrationTestConfig {
     private static final String URL = "v1/users";
 
     @Autowired
-    private UserUtils userUtils;
-
-    @Autowired
     private FileUtils fileUtils;
-
-    @Autowired
-    UserRepository userRepository;
 
     @Autowired
     @Qualifier(value = "requestSpecification")
@@ -231,7 +223,7 @@ class UserControllerIT extends IntegrationTestConfig {
     }
 
     @Test
-    @DisplayName("PUT v1/users upload an user")
+    @DisplayName("PUT v1/users update an user")
     @Sql(value = "/sql/user/init_one_users.sql", executionPhase = Sql.ExecutionPhase.BEFORE_TEST_METHOD)
     @Sql(value = "/sql/user/clear_users.sql", executionPhase = Sql.ExecutionPhase.AFTER_TEST_METHOD)
     @Order(9)
@@ -259,7 +251,7 @@ class UserControllerIT extends IntegrationTestConfig {
     }
 
     @Test
-    @DisplayName("PATCH v1/users upload an user")
+    @DisplayName("PATCH v1/users update an user")
     @Sql(value = "/sql/user/init_one_users.sql", executionPhase = Sql.ExecutionPhase.BEFORE_TEST_METHOD)
     @Sql(value = "/sql/user/clear_users.sql", executionPhase = Sql.ExecutionPhase.AFTER_TEST_METHOD)
     @Order(10)

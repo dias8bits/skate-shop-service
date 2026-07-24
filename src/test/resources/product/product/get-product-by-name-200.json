@@ -1,0 +1,11 @@
+{
+  "id": "b2f1a7b0-1234-4d89-9e01-abcdef654321",
+  "name": "shape 8.0",
+  "price": 300.00,
+  "size": "8.0",
+  "brand": "santa",
+  "color": "black",
+  "category": "shape",
+  "description": "shape maple",
+  "createdAt": "2026-07-24T14:39:00"
+}

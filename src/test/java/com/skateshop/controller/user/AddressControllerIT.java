@@ -206,6 +206,7 @@ class AddressControllerIT extends IntegrationTestConfig {
                 .statusCode(HttpStatus.NOT_FOUND.value())
                 .log().all();
     }
+
     @Test
     @DisplayName("PUT v1/address update an address")
     @Sql(value = "/sql/address/init_one_address.sql", executionPhase = Sql.ExecutionPhase.BEFORE_TEST_METHOD)
