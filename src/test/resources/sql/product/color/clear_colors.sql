@@ -1,0 +1,1 @@
+DELETE FROM colors WHERE 1=1;

@@ -1,0 +1,1 @@
+DELETE FROM sizes WHERE 1=1;
